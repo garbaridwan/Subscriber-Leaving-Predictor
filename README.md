@@ -1,6 +1,6 @@
-﻿# Telco Churn Prediction System
+﻿# Subscriber Leaving Predictor
 
-End-to-end FastAPI service for predicting customer churn using a scikit-learn Logistic Regression pipeline (artifacts/logreg_churn_model.joblib). Includes a browser GUI (/ui), interactive OpenAPI docs (/docs), health checks (/health), and SQLite prediction logging.
+End-to-end FastAPI service for predicting customer leaving using a scikit-learn Logistic Regression pipeline (artifacts/logreg_churn_model.joblib). Includes a browser GUI (/ui), interactive OpenAPI docs (/docs), health checks (/health), and SQLite prediction logging.
 ## Model Highlights
 - Selected model: Logistic Regression pipeline (0.01 MB)
 - Validation ROC-AUC: 0.8351 | Churn recall: 0.7968
